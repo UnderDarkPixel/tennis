@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    overflow-x:hidden;
+}
+
+header {
+    position: relative;
+}
+
+nav {
+    margin-top: -1000px;
+    margin-left: 100px;
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.Logo__div {
+    margin-top: 15px;
+    margin-left: 50px;
+    position: absolute;
+    z-index: 1;
+}
+
+ul {
+    width: 4500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 260px;
+    margin-top: 24px;
+    gap: 40px;
+    list-style: none;
+}
+
+.social__div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    margin-left: 16px;
+    margin-top: 6px;
+    gap: 20px;
+}
+
+.social {
+    font-size: 30px;
+}
+
+.v {
+    text-decoration: none;
+    color: white;
+}
+
+.v:not(.social):not(.share):hover {
+    text-decoration: underline;
+}
+
+.hr {
+    width: 100vh;
+    height: 1px;
+    color: white;
+    margin-left: 0px;
+}
+
+.header_txt {
+    margin: 150px 50px;
+    font-size: 40px;
+    color: white;
+}
+
+.Pause {
+    margin-top: -220px;
+    margin-left: 50px;
+}
+
+.txt_video {
+    margin-top: -60px;
+    margin-left: 150px;
+    font-size: 18px;
+    color:white
+}
+
+.cards {
+    width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 323px;
+    position: relative;
+}
+
+.card {
+    display: flex;
+    gap: 10px;
+    width: 215px;
+    height: 131px;
+    background-color: #8D86C9;
+    margin-left: 10px;
+}
+
+.card_txt {
+    color: white;
+    position: absolute;
+    z-index: 1;
+}
+
+.small_card_txt {
+    margin: 30px 30px;
+}
+
+.large_card_txt {
+    margin: 65px 30px;
+}
+
+.share {
+    margin: 62px 174px;
+}
+
+.Advantages {
+    margin: 100px 30px;
+}
+
+
+.About {
+    margin: 60px 150px;
+}
+
+.Trainers_txt {
+    margin-top: 150px;
+    margin-left: 30px;
+    margin-bottom: 80px;
+}
+
+.Aboniment_txt {
+    margin-top: 150px;
+    margin-left: 100px;
+    margin-bottom: 80px;
+}
+
+main {
+    position: relative;
+}
+
+.Trainers {
+    margin-top: 20px;
+    margin-left: 26px;
+}
+
+.arrbtn {
+    color: white;
+    width: 45px;
+    height: 45px;
+    border: none;
+    background-color: #8D86C9;
+    transition: all 0.5s ease;
+}
+
+
+
+.clr {
+    color: white !important;
+}
+
+.left {
+    position: absolute;
+    right: 80px;
+    top: 1650px;
+}
+
+.right {
+    position: absolute;
+    right: 20px;
+    top: 1650px;
+}
+.A_txt {
+    margin-top: -118px;
+    margin-left: 680px;
+    margin-bottom: 80px;
+}
+
+.leftd {
+    position: absolute;
+    right: 80px;
+    top: 2325px;
+}
+
+.rightd {
+    position: absolute;
+    right: 20px;
+    top: 2325px;
+}
+
+.arrbtn:hover {
+    cursor: pointer;
+    background-color: #565279;
+    transform: scale(1.1, 1.1);
+}
+
+.btn_div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 100px;
+    gap: 20px;
+}
+
+.large_btn {
+    width: 526px;
+    height: 60px;
+    background-color: #8D86C9;
+    position: relative;
+    color: #fff;
+}
+
+.lb_txt {
+    margin-top: 20px;
+    margin-left: 40px;
+    color: white;
+}
+
+.lb_icon {
+    position: absolute;
+    right: 30px;
+    top: 25px;
+}
+
+.img {
+    position: absolute;
+    bottom: 0px;
+    right: 20px;
+}
+
+.foot {
+    width: 100wh;
+    height: 100px;
+    margin-top: 100px;
+    background-color: #F7ECE1;
+    position: relative;
+}
+
+.hr {
+    width: 100vw;
+    height: 1px;
+    background-color: #fff;
+    margin-top: 100px;
+    margin-left: -7000px;
+}
+
+#socialYT {
+    color: black !important;
+}
+
+a {
+    text-decoration: none;
+}
+
+.a {
+    color: #000;
+}
+
+.d {
+    color: #8D86C9;
+    position: absolute;
+    top: 40px;
+    left: 100px;
+}
+
+.ul {
+    position: absolute;
+    top: 5px;
+    left: 100px;
+}
